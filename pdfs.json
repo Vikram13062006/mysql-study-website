@@ -1,0 +1,113 @@
+
+[
+  {
+    "title": "1.1 Introduction to SQL",
+    "file": "1.1) INTRODUCTION TO SQL.pdf",
+    "category": "SQL Basics"
+  },
+  {
+    "title": "1.2 Types of SQL Commands",
+    "file": "1.2) TYPES OF SQL COMMANDS.pdf",
+    "category": "SQL Basics"
+  },
+  {
+    "title": "1.3 SQL Datatypes & Constraints",
+    "file": "1.3) SQL DATATYPES & CONSTRAINTS.pdf",
+    "category": "SQL Basics"
+  },
+  {
+    "title": "3. CRUD Operations",
+    "file": "3) CRUD OPERATIONS.pdf",
+    "category": "SQL Operations"
+  },
+  {
+    "title": "4. Table with Constraints",
+    "file": "4) TABLE WITH CONSTRAINS.pdf",
+    "category": "SQL Basics"
+  },
+  {
+    "title": "5. Querying Using SELECT",
+    "file": "5) QUERYING USING SELECT.pdf",
+    "category": "SQL Queries"
+  },
+  {
+    "title": "5.1 Querying Sample Data",
+    "file": "5.1_QUERYING SAMPLE DATA.pdf",
+    "category": "SQL Queries"
+  },
+  {
+    "title": "6. Auto Commit",
+    "file": "6) AUTO COMMIT.pdf",
+    "category": "Transactions"
+  },
+  {
+    "title": "7. Transaction",
+    "file": "7) TRANSACTION.pdf",
+    "category": "Transactions"
+  },
+  {
+    "title": "8. SQL Functions & Aggregate Functions",
+    "file": "8) SQL FUNCTIONS & AGGREGATE FUNCTIONS.pdf",
+    "category": "SQL Functions"
+  },
+  {
+    "title": "9. Primary Key & Foreign Key",
+    "file": "9) PRIMARY KEY & FOREIGN KEY.pdf",
+    "category": "Keys & Relationships"
+  },
+  {
+    "title": "10. SQL Joins",
+    "file": "10) SQL JOINS.pdf",
+    "category": "SQL Joins"
+  },
+  {
+    "title": "11. Union & Union All",
+    "file": "11) UNION & UNION ALL.pdf",
+    "category": "SQL Joins"
+  },
+  {
+    "title": "12. Self Join",
+    "file": "12) SELF JOIN.pdf",
+    "category": "SQL Joins"
+  },
+  {
+    "title": "13. Group By",
+    "file": "13) GROUP BY.pdf",
+    "category": "SQL Queries"
+  },
+  {
+    "title": "14. Having in MySQL",
+    "file": "14) HAVING IN MYSQL.pdf",
+    "category": "SQL Queries"
+  },
+  {
+    "title": "15. SQL Views",
+    "file": "15) SQL VIEWS.pdf",
+    "category": "Advanced SQL"
+  },
+  {
+    "title": "16. SQL Indexes",
+    "file": "16) SQL INDEXES.pdf",
+    "category": "Advanced SQL"
+  },
+  {
+    "title": "17. Sub-Queries",
+    "file": "17) SUB-QUERIES.pdf",
+    "category": "SQL Queries"
+  },
+  {
+    "title": "18.1 Stored Procedure",
+    "file": "18.1) STORED PROCEDURE.pdf",
+    "category": "Advanced SQL"
+  },
+  {
+    "title": "18.2 Stored Procedure",
+    "file": "18.2) STORED PROCEDURE.pdf",
+    "category": "Advanced SQL"
+  },
+  {
+    "title": "SQL Triggers - Complete Notes",
+    "file": "sql_triggers_complete_notes_copyable_queries.pdf",
+    "category": "Advanced SQL"
+  }
+]

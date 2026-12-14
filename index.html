@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MySQL Study Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span>▣</span> MySQL Hub
+        </div>
+
+        <nav>
+            <a href="#" class="active" id="homeLink">
+                🏠 Dashboard
+            </a>
+
+            <a href="#notes" id="allNotesLink">
+                📚 All Notes
+            </a>
+
+            <a href="#" id="bookmarksLink">
+                ⭐ Bookmarks
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>YOUR PERSONAL</p>
+            <h3>Learning Space 💙</h3>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+
+            <div>
+                <h2>MySQL Study Hub</h2>
+                <p>Your personal database learning library</p>
+            </div>
+
+            <button id="themeToggle" class="theme-btn">
+                🌙
+            </button>
+
+        </header>
+
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+
+            <div>
+                <p class="eyebrow">
+                    WELCOME TO YOUR STUDY SPACE
+                </p>
+
+                <h1>
+                    Learn MySQL.
+                    <span>Grow Your Skills.</span>
+                </h1>
+
+                <p>
+                    Everything you need to master MySQL,
+                    all in one place.
+                </p>
+            </div>
+
+            <div class="welcome-icon">
+                🗄️
+            </div>
+
+        </section>
+
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <span>📚</span>
+
+                <div>
+                    <h2 id="totalNotes">0</h2>
+                    <p>Total PDF Notes</p>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <span>📂</span>
+
+                <div>
+                    <h2 id="totalCategories">0</h2>
+                    <p>Categories</p>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <span>⭐</span>
+
+                <div>
+                    <h2 id="totalBookmarks">0</h2>
+                    <p>Bookmarks</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Notes Section -->
+        <section class="notes-section" id="notes">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2 id="sectionTitle">
+                        Your Study Materials
+                    </h2>
+
+                    <p>
+                        Explore your MySQL learning resources
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Search and Filter -->
+            <div class="search-area">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="🔍 Search your notes..."
+                >
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                </select>
+
+            </div>
+
+
+            <!-- PDF Cards -->
+            <div id="notesGrid" class="notes-grid">
+
+                <p>Loading your notes...</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            Made with ❤️ for MySQL learners
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
